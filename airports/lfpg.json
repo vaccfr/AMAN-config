@@ -17,49 +17,49 @@
       "id": "26R",
       "qfu": 266,
       "group": "sud",
-      "defaultThroughput": 90
+      "defaultThroughput": 115
     },
     {
       "id": "26L",
       "qfu": 266,
       "group": "sud",
-      "defaultThroughput": 135
+      "defaultThroughput": 115
     },
     {
       "id": "27R",
       "qfu": 266,
       "group": "nord",
-      "defaultThroughput": 105
+      "defaultThroughput": 115
     },
     {
       "id": "27L",
       "qfu": 266,
       "group": "nord",
-      "defaultThroughput": 90
+      "defaultThroughput": 115
     },
     {
       "id": "08R",
       "qfu": 86,
       "group": "sud",
-      "defaultThroughput": 90
+      "defaultThroughput": 115
     },
     {
       "id": "08L",
       "qfu": 86,
       "group": "sud",
-      "defaultThroughput": 90
+      "defaultThroughput": 115
     },
     {
       "id": "09R",
       "qfu": 86,
       "group": "nord",
-      "defaultThroughput": 90
+      "defaultThroughput": 115
     },
     {
       "id": "09L",
       "qfu": 86,
       "group": "nord",
-      "defaultThroughput": 90
+      "defaultThroughput": 115
     }
   ],
   "transitions": [
