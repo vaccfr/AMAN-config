@@ -50,9 +50,9 @@
       "symbol": "D",
       "sector": "N",
       "approachTimes": {
-        "HEAVY": 760,
-        "MEDIUM": 760,
-        "LIGHT": 760
+        "HEAVY": 720,
+        "MEDIUM": 720,
+        "LIGHT": 720
       },
       "availableRunways": [
         "31R",
